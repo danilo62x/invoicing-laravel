@@ -1,0 +1,14 @@
+{
+  "name": "Conta Certa — Faturamento & Financeiro",
+  "short_name": "Conta Certa",
+  "description": "Faturamento para prestador de serviço: faturas, orçamentos, recorrentes, despesas e relatórios.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#465fff",
+  "icons": [
+    { "src": "/pwa-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/pwa-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
